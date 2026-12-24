@@ -109,14 +109,6 @@ byId('copy').onclick=async()=>{
   setTimeout(()=>button.textContent='Copy',2500);
 };
 
-// Keep the method labels next to their values when the layout stacks on phones.
-const comparison = document.querySelector('.same-mllm');
-for (const row of comparison.tBodies[0].rows) {
-  for (const cell of row.querySelectorAll('td')) {
-    cell.dataset.method=comparison.tHead.rows[0].cells[cell.cellIndex].textContent;
-  }
-}
-
 // Related work remains reachable with a pointer, keyboard or touch.
 const works = byId('works');
 const trigger = works.querySelector('summary');

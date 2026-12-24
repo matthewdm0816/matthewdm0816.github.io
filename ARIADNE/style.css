@@ -49,11 +49,11 @@ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);font-weight:400}
 th:first-child{text-align:left}
 thead th{font-size:13.5px;font-weight:600;color:var(--muted);border-bottom-color:#84929e}
-.yes,.ours,.ours-col{color:var(--teal)}
+.yes,.ours{color:var(--teal)}
 .no{color:#ac3e27}
 .uncertain{color:var(--muted)}
-.ours,.ours-col{background:#eaf5f1}
-.ours>*,td.ours-col,th.ours-col{font-weight:650}
+.ours{background:#eaf5f1}
+.ours>*{font-weight:650}
 section+section{padding:36px 0 0;margin:40px auto 0;border-top:1px solid var(--line)}
 .prose{max-width:790px;margin-left:auto;margin-right:auto}
 h2{font-size:34px;margin:0 0 18px;text-align:center}
@@ -121,19 +121,13 @@ footer{font-size:13px}#large{max-width:86vw}
 #frames img{aspect-ratio:4/3;object-fit:contain}
 .same-mllm caption{text-align:left;font-size:14px;color:var(--muted);margin:0 0 6px}
 @media(max-width:600px){
-.same-mllm{font-size:13px}
-.same-mllm thead th{font-size:12px}
-.same-mllm th,.same-mllm td{padding:9px 5px}
+  .same-mllm{table-layout:fixed;font-size:clamp(12px,3.4vw,14px);text-align:center}
+  .same-mllm thead th{white-space:normal;line-height:1.25;font-size:inherit;text-wrap:balance}
+  .same-mllm th,.same-mllm td{padding:9px 2px}
+  .same-mllm th:first-child{width:25%}
 }
-
-@media(max-width:540px){
-.same-mllm,.same-mllm caption,.same-mllm tbody{display:block;width:100%}
-.same-mllm thead{position:absolute;width:1px;height:1px;clip-path:inset(100%);overflow:hidden}
-.same-mllm tr{display:grid;grid-template-columns:1fr 1fr;margin-top:14px}
-.same-mllm th{grid-column:1/-1;font-size:15px;font-weight:600}
-.same-mllm td{text-align:left;font-size:15px;padding:8px 10px}
-.same-mllm td::before{display:block;content:attr(data-method);font-size:13px;color:var(--muted)}
-.same-mllm td.ours-col::before{color:var(--teal)}
+@media(max-width:360px){
+  .same-mllm{letter-spacing:-.025em}
 }
 
 /* Compact resource links and related publications. */

@@ -142,11 +142,13 @@
 <h3>Comparing frameworks with the same model</h3><p>To test whether the ranking depends on the underlying model, we compare the four methods on ScanRefer with each of two open-weight Qwen models. ARIADNE ranks first on both, leading SPAZER at Acc@0.5 by 3.6 points on Qwen3.8-27B and 3.2 points on Qwen3.6-27B.</p>
 </div>
 <div class="overflow same-mllm-wrap">
-<table class="same-mllm"><caption>ScanRefer · Acc@0.25 / Acc@0.5 (%)</caption><thead><tr><th>Model</th><th>SeeGround</th><th>SeqVLM</th><th>SPAZER</th><th class="ours-col">ARIADNE</th></tr></thead>
+<table class="same-mllm"><caption>ScanRefer · Acc@0.25 / Acc@0.5 (%)</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Seed 2.0 Lite</th><th scope="col">Qwen3.8-27B</th><th scope="col">Qwen3.6-27B</th></tr></thead>
 <tbody>
-<tr><th scope="row">Seed 2.0 Lite</th><td>53.2 / 47.6</td><td>57.2 / 52.0</td><td>60.8 / 52.8</td><td class="ours-col">62.4 / 55.6</td></tr>
-<tr><th scope="row">Qwen3.8-27B</th><td>52.8 / 45.6</td><td>53.6 / 47.6</td><td>58.4 / 50.8</td><td class="ours-col">61.6 / 54.4</td></tr>
-<tr><th scope="row">Qwen3.6-27B</th><td>51.6 / 45.2</td><td>52.0 / 46.4</td><td>57.6 / 49.2</td><td class="ours-col">59.6 / 52.4</td></tr>
+<tr><th scope="row">SeeGround</th><td>53.2 / 47.6</td><td>52.8 / 45.6</td><td>51.6 / 45.2</td></tr>
+<tr><th scope="row">SeqVLM</th><td>57.2 / 52.0</td><td>53.6 / 47.6</td><td>52.0 / 46.4</td></tr>
+<tr><th scope="row">SPAZER</th><td>60.8 / 52.8</td><td>58.4 / 50.8</td><td>57.6 / 49.2</td></tr>
+<tr class="ours"><th scope="row">ARIADNE</th><td>62.4 / 55.6</td><td>61.6 / 54.4</td><td>59.6 / 52.4</td></tr>
 </tbody></table>
 </div>
 </div>
