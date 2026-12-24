@@ -530,6 +530,10 @@ html {
 }
 
 /* Venue badge variants — muted, same-weight hues */
+.publication-card__venue.venue--iclr {
+  background: linear-gradient(150deg, #245966, #193e50);
+}
+
 .publication-card__venue.venue--icml {
   background: linear-gradient(150deg, #b05340, #9c4630);
 }

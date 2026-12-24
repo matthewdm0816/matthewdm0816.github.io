@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="-18 -20 160 160" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ariadne’s thread leads through a maze">
+  <path stroke="#203149" stroke-width="6.3" d="M0 80V6Q0 0 6 0H114Q120 0 120 6V20 M120 40V114Q120 120 114 120H6Q0 120 0 114V100 M0 20H20 M0 60H20V40 M0 80H20 M20 100H40 M40 60V120 M40 20H60V0 M40 40H80V0 M60 40V60H80 M80 20H100 M60 100V80H100V40 M80 80V120 M100 100V120"/>
+  <g stroke="#009579" stroke-width="5.6">
+    <path d="M-8 90H26Q30 90 30 86V54Q30 50 34 50H46Q50 50 50 54V66Q50 70 54 70H86Q90 70 90 66V34Q90 30 94 30H136"/>
+    <circle cx="-8" cy="90" r="5.5" fill="#009579" stroke="none"/>
+    <path d="M130 23L137 30L130 37"/>
+  </g>
+</svg>

@@ -64,6 +64,20 @@ redirect_from:
     <div class="publication-list">
       <article class="publication-card publication-card--featured" data-reveal style="--reveal-delay: 0ms">
         <div class="publication-card__meta">
+          <span class="publication-card__venue venue--iclr">ICLR</span>
+          <span class="publication-card__year">2027</span>
+        </div>
+        <h3>ARIADNE: Disambiguation-Guided Active Perception for Zero-Shot 3D Visual Grounding</h3>
+        <p><strong>Wentao Mo</strong>, Yang Liu</p>
+        <div class="publication-card__links">
+          <a href="https://openreview.net/forum?id=ISGH4DAv4F">Paper</a>
+          <a href="https://github.com/oceanflowlab/ARIADNE">Code</a>
+          <a href="https://matthewdm0816.github.io/ARIADNE/">Project</a>
+        </div>
+      </article>
+
+      <article class="publication-card" data-reveal style="--reveal-delay: 70ms">
+        <div class="publication-card__meta">
           <span class="publication-card__venue venue--icml">ICML</span>
           <span class="publication-card__year">2026</span>
         </div>
@@ -77,7 +91,7 @@ redirect_from:
         </div>
       </article>
 
-      <article class="publication-card" data-reveal style="--reveal-delay: 70ms">
+      <article class="publication-card" data-reveal style="--reveal-delay: 140ms">
         <div class="publication-card__meta">
           <span class="publication-card__venue venue--acmmm">ACM Multimedia</span>
           <span class="publication-card__year">2025</span>
@@ -91,7 +105,7 @@ redirect_from:
         </div>
       </article>
 
-      <article class="publication-card" data-reveal style="--reveal-delay: 140ms">
+      <article class="publication-card" data-reveal style="--reveal-delay: 210ms">
         <div class="publication-card__meta">
           <span class="publication-card__venue venue--aaai">AAAI</span>
           <span class="publication-card__year">2024</span>
@@ -105,7 +119,7 @@ redirect_from:
         </div>
       </article>
 
-      <article class="publication-card" data-reveal style="--reveal-delay: 210ms">
+      <article class="publication-card" data-reveal style="--reveal-delay: 280ms">
         <div class="publication-card__meta">
           <span class="publication-card__venue venue--ijcai">IJCAI</span>
           <span class="publication-card__year">2024</span>
