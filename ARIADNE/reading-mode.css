@@ -1,0 +1,24 @@
+/* Same placement and state indicator on both reading surfaces. */
+.reading-mode {
+  display:inline-flex; align-items:center; flex-shrink:0; gap:2px;
+  background:#eff4f3; border:1px solid #d7e2de; padding:3px;
+  border-radius:10px; font:600 14px/1.2 "Segoe UI",system-ui,sans-serif;
+  color:#37514f; white-space:nowrap;
+}
+.reading-mode > * {
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  min-height:32px; padding:0 12px; border-radius:7px; color:inherit;
+}
+.reading-mode [aria-current] {background:#007365;color:white}
+.reading-mode small {
+  border-radius:4px; padding:2px 5px; font:600 11px/1.15 "Segoe UI",system-ui,sans-serif;
+  background:#d2e9e2; color:#075b50;
+}
+.reading-mode [aria-current] small {background:#ffffff32;color:white}
+.reading-mode a:hover,.reading-mode a:focus-visible{background:white;color:#006a5c;text-decoration:none}
+@media(max-width:820px){
+  .reading-mode{font-size:13px;padding:2px}
+  .reading-mode > *{min-height:30px;padding:0 10px;gap:5px}
+}
+@media(max-width:360px){.reading-mode > *{padding:0 8px}}
+@media print{.reading-mode{display:none}}

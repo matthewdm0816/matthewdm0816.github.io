@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARIADNE · Research canvas</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/thread.svg">
+<link rel="stylesheet" href="canvas.css">
+<link rel="stylesheet" href="../reading-mode.css">
+<script defer src="canvas.js"></script>
+</head>
+<body>
+<header>
+  <button id="home" title="Show the whole canvas"><img src="../assets/thread.svg" alt="">ARIADNE</button>
+  <nav aria-label="Resources"><a href="https://openreview.net/forum?id=ISGH4DAv4F" target="_blank" rel="noopener">Paper ↗</a><a href="https://github.com/oceanflowlab/ARIADNE" target="_blank" rel="noopener">Code ↗</a>
+  <button data-read="citation">Cite</button></nav>
+  <div class="reading-mode" role="group" aria-label="Reading mode">
+    <a class="regular" href="../">Page</a>
+    <span aria-current="page">Canvas <small>Beta</small></span>
+  </div>
+</header>
+<main id="map" tabindex="0" aria-label="ARIADNE research canvas" aria-describedby="hint">
+  <div id="world">
+    <svg class="connections" width="2040" height="970" viewBox="0 0 2040 970" aria-hidden="true">
+      <defs><marker id="arrow" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M2 1L9 6L2 11"/></marker></defs>
+      <g id="paths"></g>
+    </svg>
+    <article class="node cover" id="node-abstract" data-key="abstract" data-name="Abstract">
+       <div class="venue">ICLR 2027</div><h1>ARIADNE</h1><p>Disambiguation-Guided Active Perception for <span class="nowrap">Zero-Shot</span> 3D Visual Grounding</p>
+       <div class="authors"><a href="https://matthewdm0816.github.io/">Wentao Mo</a><a href="https://www.csyangliu.com/">Yang Liu</a></div><div class="institute">Wangxuan Institute of Computer Technology, Peking University</div>
+       <div class="actions"><button data-read="abstract">Abstract ↗</button><button data-read="citation">BibTeX</button></div></article><article class="node" id="node-task" data-key="task" data-name="The grounding task">
+          <button class="node-title" data-read="task"><span>01</span>The grounding task<i aria-hidden="true">↗</i></button>
+          <img src="../assets/teaser.svg" alt="Two red chairs sit between the same two tables. The close-ups omit the whiteboard and the room overview makes the orientation hard to see. A shared view shows that only chair A faces the board." draggable="false"></article><article class="node" id="node-method" data-key="method" data-name="Active perception">
+          <button class="node-title" data-read="method"><span>02</span>Active perception<i aria-hidden="true">↗</i></button>
+          <img src="../assets/method.svg" alt="ARIADNE checks each part of the description, proposes local, stitched and rendered views, and selects one through Online Evidence Transport. The model verifies the remaining claim and uses the updated judgments to guide the next observation." draggable="false"></article><article class="node" id="node-construction" data-key="construction" data-name="Constructing views">
+          <button class="node-title" data-read="construction"><span>03</span>Constructing views<i aria-hidden="true">↗</i></button>
+          <div class="choices" role="group" aria-label="Select view"><button data-choice="view" data-index="0" aria-pressed="false">Local</button><button data-choice="view" data-index="1" aria-pressed="true">Stitch</button><button data-choice="view" data-index="2" aria-pressed="false">Render</button></div><div data-pane="view" data-index="0" hidden><img src="../assets/local.svg" alt="The selected photograph preserves the appearance of a red chair." draggable="false"></div><div data-pane="view" data-index="1"><img src="../assets/stitch.svg" alt="Overlapping camera frames align into one wider view of the chairs and whiteboard." draggable="false"></div><div data-pane="view" data-index="2" hidden><img src="../assets/render.svg" alt="A virtual camera in the 3D room gives a new view of the chairs relative to the whiteboard." draggable="false"></div></article><article class="node" id="node-oet" data-key="oet" data-name="Selecting a view">
+          <button class="node-title" data-read="oet"><span>04</span>Selecting a view<i aria-hidden="true">↗</i></button>
+          <img src="../assets/oet.svg" alt="The circle areas show how much weight each chair assigns to each proposed view. The two green circles in the Stitch 2 column give it the largest combined weight. Verification shows chair A facing the whiteboard and chair B facing away." draggable="false"></article><article class="node" id="node-examples" data-key="examples" data-name="Examples from ScanNet">
+          <button class="node-title" data-read="examples"><span>05</span>Examples from ScanNet<i aria-hidden="true">↗</i></button>
+          <div data-pane="scene" data-index="0"><img src="../assets/a_stitch_scene0251_00.png" alt="Target door 14 and the light floor beyond are visible beside the trash cans." draggable="false"><p>Target door 14 and the light floor beyond are visible beside the trash cans.</p></div><div data-pane="scene" data-index="1" hidden><img src="../assets/c_render_scene0251_00.png" alt="Target door 13 is visible between the trash cans and the folding tables." draggable="false"><p>Target door 13 is visible between the trash cans and the folding tables.</p></div><div data-pane="scene" data-index="2" hidden><img src="../assets/b_stitch_scene0046_00.png" alt="Target backpack 50 is farther from window 56 than backpack 52." draggable="false"><p>Target backpack 50 is farther from window 56 than backpack 52.</p></div><div data-pane="scene" data-index="3" hidden><img src="../assets/d_render_scene0644_00.png" alt="Target monitor 42 is rightmost in the front row; rear monitors remain visible." draggable="false"><p>Target monitor 42 is rightmost in the front row; rear monitors remain visible.</p></div><div class="choices" role="group" aria-label="Select scene"><button data-choice="scene" data-index="0" aria-pressed="true">Floor</button><button data-choice="scene" data-index="1" aria-pressed="false">Position</button><button data-choice="scene" data-index="2" aria-pressed="false">Bags</button><button data-choice="scene" data-index="3" aria-pressed="false">Monitors</button></div></article><article class="node" id="node-results" data-key="results" data-name="Results">
+          <button class="node-title" data-read="results"><span>06</span>Results<i aria-hidden="true">↗</i></button>
+          <div class="metrics"><div>ScanRefer<span>62.4<small>%</small></span><p>Acc@0.25</p></div>
+       <div>Nr3D<span>68.0<small>%</small></span><p>Accuracy without ground-truth class labels</p></div></div>
+       <button class="see-all" data-read="results">All comparisons →</button></article>
+  </div>
+</main>
+<div class="hud">
+  <div class="route">
+    <button id="previous" aria-label="Previous section" title="Previous section (←)">←</button>
+    <label><select id="jump" aria-label="Go to section"><option value="all">Overview</option></select></label>
+    <button id="next" aria-label="Next section" title="Next section (→)">→</button>
+  </div>
+  <span id="hint">Drag to pan &nbsp;·&nbsp; Ctrl + scroll to zoom &nbsp;·&nbsp; Click to read</span>
+  <div class="scale">
+    <button id="minus" aria-label="Zoom out">−</button><button id="percent" title="Reset zoom to 100%">100%</button><button id="plus" aria-label="Zoom in">+</button>
+    <button id="fit" title="Fit canvas (0)" aria-label="Fit canvas"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 8V2H8M12 2H18V8M18 12V18H12M8 18H2V12"/></svg></button>
+  </div>
+</div>
+<dialog id="reader" aria-label="Reading view">
+  <div class="reader-bar"><button id="return">← Canvas</button><span></span><button id="close" aria-label="Close reading view">×</button></div>
+  <div class="pages"><section id="read-abstract" hidden><h2>Abstract</h2><p>Zero-shot 3D visual grounding aims to locate an object in a 3D scene from a natural-language expression without task-specific training. Object-centric local views preserve photographic color and texture detail from captured RGB images, but may omit the anchor objects needed to judge spatial relations. Rendered global perspective views provide wider context, but small object scale, occlusion, and reconstruction artifacts can obscure the details needed for <strong>candidate disambiguation</strong>.</p><p>We introduce ARIADNE, a disambiguation-guided active perception framework that adapts its observations to the ambiguity remaining among candidates without fine-tuning or test-time training. We first decompose the expression into <strong>visual claims</strong> about target attributes and relations to anchor objects and track which claims remain unresolved for each candidate. Our <strong>Relation-Centric Observation Construction</strong> (RCOC) provides complementary captured, stitched, and rendered views for comparing candidates and anchor objects in shared visual context.</p><p>When several views are available for a comparison, <strong>Online Evidence Transport</strong> (OET) jointly matches the candidates' evidence needs to these views and selects the next observation. OET balances visibility and visual quality within a transport objective, with graph and history regularization coordinating view selection across candidates and successive comparisons. Together, these components form an adaptive observation and decision loop, with each new view guiding the next comparison toward the distinctions still needed to identify the target.</p><p>Experiments on ScanRefer and Nr3D show gains of <strong>3.5</strong> percentage points in overall Acc@0.25 and <strong>4.2</strong> percentage points in overall accuracy, respectively, over the current state-of-the-art zero-shot baselines.</p></section><section id="read-task" hidden><h2>The grounding task</h2><img src="../assets/teaser.svg" alt="Two red chairs sit between the same two tables. The close-ups omit the whiteboard and the room overview makes the orientation hard to see. A shared view shows that only chair A faces the board." draggable="false"><figcaption>Both red chairs sit between the tables. To tell them apart, ARIADNE finds a view that shows which chair faces the whiteboard.</figcaption></section><section id="read-method" hidden><h2>Disambiguation-Guided Active Perception</h2><p class="prose method-intro">In the chair example, color and position leave two candidates. The remaining question is whether each chair faces the whiteboard. ARIADNE uses that question to propose views, choose one for comparison, and update its judgment about each chair.</p><img src="../assets/method.svg" alt="ARIADNE checks each part of the description, proposes local, stitched and rendered views, and selects one through Online Evidence Transport. The model verifies the remaining claim and uses the updated judgments to guide the next observation." draggable="false"></section><section id="read-construction" hidden><h2>Relation-Centric Observation Construction</h2><p class="prose">Once the model has identified the objects it needs to compare, Relation-Centric Observation Construction (RCOC) proposes views from three sources. A single source can offer several alternatives, such as panoramas made from different sets of overlapping frames.</p><div class="choices" role="group" aria-label="Select view"><button data-choice="view" data-index="0" aria-pressed="false">Local</button><button data-choice="view" data-index="1" aria-pressed="true">Stitch</button><button data-choice="view" data-index="2" aria-pressed="false">Render</button></div><div data-pane="view" data-index="0" hidden><p class="view-principle">Select a frame in which depth confirms the object is visible. A close-up preserves its color and texture.</p><div class="pair"><img src="../assets/local.svg" alt="The selected photograph preserves the appearance of a red chair." draggable="false"><img src="../assets/local.png" alt="Captured single-frame RGB observation with object boxes." draggable="false"></div><figcaption>The image shows both backpacks, but the window falls outside the frame. Their appearance alone cannot settle the comparison.</figcaption></div><div data-pane="view" data-index="1"><p class="view-principle">Use camera poses and depth to project overlapping frames onto a common cylinder. Align and blend the overlaps to preserve a shared reference.</p><div class="pair"><img src="../assets/stitch.svg" alt="Overlapping camera frames align into one wider view of the chairs and whiteboard." draggable="false"><img src="../assets/b_stitch_scene0046_00.png" alt="Stitched view showing candidate backpacks 50 and 52 alongside window 56." draggable="false"></div><figcaption>The panorama includes the window and both bags. The backpack on the left is farther from the window than the one beside the bed.</figcaption></div><div data-pane="view" data-index="2" hidden><p class="view-principle">Move a virtual camera around the reconstructed scene to find a viewpoint that avoids occlusion and shows the relevant objects together.</p><div class="pair"><img src="../assets/render.svg" alt="A virtual camera in the 3D room gives a new view of the chairs relative to the whiteboard." draggable="false"><img src="../assets/c_render_scene0251_00.png" alt="Rendered 3D view showing doors 13 and 14 with trash cans and folding tables 16 and 17." draggable="false"></div><figcaption>A new viewpoint reveals door 13 between the trash cans and the folding tables. Door 14 is on the opposite side.</figcaption></div></section><section id="read-oet" hidden><h2>Online Evidence Transport</h2><p class="prose">The clearest photo of chair A may barely show chair B. Separate close-ups can also leave the whiteboard out of both images. Online Evidence Transport (OET) weighs the needs of both candidates to select a single view for comparison.</p><div class="pair"><img src="../assets/oet.svg" alt="The circle areas show how much weight each chair assigns to each proposed view. The two green circles in the Stitch 2 column give it the largest combined weight. Verification shows chair A facing the whiteboard and chair B facing away." draggable="false"><div class="oet-steps">
+<h4>What can each view reveal?</h4>
+<p>For each chair, ARIADNE estimates how much of the chair and whiteboard would be visible, how large they would appear, and how much detail the image would preserve. A clear close-up of a chair is of little use if the board is out of frame.</p>
+<h4>How is one view chosen?</h4>
+<p>Each row represents a chair and each column a proposed view. Larger circles indicate greater weight. Photo 1 favors A but barely shows B. OET uses graph regularization to coordinate the weights for candidates that can be seen together. <strong>Stitch 2</strong> receives the highest total weight across both rows.</p>
+<h4>What changes after the observation?</h4>
+<p>The selected panorama shows A facing the board and B facing away, so ARIADNE selects A. When a comparison remains unresolved, OET updates the weights for another round. History regularization carries forward earlier preferences for views that are still available, while allowing new evidence to change the choice.</p>
+</div></div></section><section id="read-examples" hidden><h2>Examples from ScanNet</h2><p class="prose examples-lead">The first two examples show the same doors. A stitched photograph reveals the floor beyond one door. A new viewpoint shows which door lies between the trash cans and the tables.</p><div class="choices" role="group" aria-label="Select scene"><button data-choice="scene" data-index="0" aria-pressed="true">Doors · Floor color</button><button data-choice="scene" data-index="1" aria-pressed="false">Doors · Position</button><button data-choice="scene" data-index="2" aria-pressed="false">Backpacks</button><button data-choice="scene" data-index="3" aria-pressed="false">Monitors</button></div><div data-pane="scene" data-index="0"><blockquote>“The open door by the trash cans leading into a room with white flooring”</blockquote>
+            <div class="pair"><figure><img src="../assets/a_stitch_scene0251_00.png" alt="Target door 14 and the light floor beyond are visible beside the trash cans." draggable="false"><figcaption>Nr3D · scene0251_00 · Stitch</figcaption>
+            </figure><div><p>The door leads into a room that has white flooring.</p><table><thead><tr><th>Candidate</th><th>Before</th><th>After</th></tr></thead>
+            <tbody><tr><th>13</th><td class="uncertain">Unresolved</td><td class="uncertain">Unresolved</td></tr><tr><th>14</th><td class="yes">Supported</td><td class="yes">Supported</td></tr></tbody></table><p>Target door 14 and the light floor beyond are visible beside the trash cans.</p></div></div></div><div data-pane="scene" data-index="1" hidden><blockquote>“The door between grey trash can and two folding tables”</blockquote>
+            <div class="pair"><figure><img src="../assets/c_render_scene0251_00.png" alt="Target door 13 is visible between the trash cans and the folding tables." draggable="false"><figcaption>Nr3D · scene0251_00 · Render</figcaption>
+            </figure><div><p>The door is between a grey trash can and two folding tables.</p><table><thead><tr><th>Candidate</th><th>Before</th><th>After</th></tr></thead>
+            <tbody><tr><th>13</th><td class="yes">Supported</td><td class="yes">Supported</td></tr><tr><th>14</th><td class="uncertain">Unresolved</td><td class="no">Contradicted</td></tr></tbody></table><p>Target door 13 is visible between the trash cans and the folding tables.</p></div></div></div><div data-pane="scene" data-index="2" hidden><blockquote>“Find the backpack that is farthest away from the window”</blockquote>
+            <div class="pair"><figure><img src="../assets/b_stitch_scene0046_00.png" alt="Target backpack 50 is farther from window 56 than backpack 52." draggable="false"><figcaption>Nr3D · scene0046_00 · Stitch</figcaption>
+            </figure><div><p>The backpack is the farthest one from the window.</p><table><thead><tr><th>Candidate</th><th>Before</th><th>After</th></tr></thead>
+            <tbody><tr><th>50</th><td class="yes">Supported</td><td class="yes">Supported</td></tr><tr><th>52</th><td class="uncertain">Unresolved</td><td class="no">Contradicted</td></tr></tbody></table><p>Target backpack 50 is farther from window 56 than backpack 52.</p></div></div><h4>Source frames</h4><div class="frames"><img src="../assets/02340.jpg" alt="Frame 02340" draggable="false"><img src="../assets/02420.jpg" alt="Frame 02420" draggable="false"><img src="../assets/00180.jpg" alt="Frame 00180" draggable="false"></div></div><div data-pane="scene" data-index="3" hidden><blockquote>“This is a rectangular flat panel monitor. it is the last monitor on the right in the front row of monitors.”</blockquote>
+            <div class="pair"><figure><img src="../assets/d_render_scene0644_00.png" alt="Target monitor 42 is rightmost in the front row; rear monitors remain visible." draggable="false"><figcaption>ScanRefer · scene0644_00 · Render</figcaption>
+            </figure><div><p>The monitor is the last one on the right among the monitors in the front row.</p><table><thead><tr><th>Candidate</th><th>Before</th><th>After</th></tr></thead>
+            <tbody><tr><th>2</th><td class="yes">Supported</td><td class="uncertain">Unresolved</td></tr><tr><th>10</th><td class="uncertain">Unresolved</td><td class="no">Contradicted</td></tr><tr><th>42</th><td class="yes">Supported</td><td class="yes">Supported</td></tr><tr><th>57</th><td class="uncertain">Unresolved</td><td class="uncertain">Unresolved</td></tr></tbody></table><p>Target monitor 42 is rightmost in the front row; rear monitors remain visible.</p></div></div></div></section><section id="read-results" hidden><h2>Results</h2><p class="prose results-intro">Zero-shot grounding accuracy on ScanRefer and Nr3D, in percent. Higher is better.</p><div class="results">
+<div><h3>ScanRefer</h3><p>With Mask3D proposals, ARIADNE leads at both 3D box overlap thresholds. On queries with same-class distractors, it improves over SPAZER by 4.4 points at Acc@0.5.</p>
+<table><thead><tr><th>Method</th><th>Acc@0.25</th><th>Acc@0.5</th></tr></thead>
+<tbody><tr><th>VLM-Grounder</th><td>51.6</td><td>32.8</td></tr>
+<tr><th>SeqVLM</th><td>55.6</td><td>49.6</td></tr>
+<tr><th>SPAZER</th><td>57.2</td><td>48.8</td></tr>
+<tr><th>Z3D</th><td>58.9</td><td>52.7</td></tr>
+<tr class="ours"><th>ARIADNE</th><td>62.4</td><td>55.6</td></tr></tbody></table></div>
+<div><h3>Nr3D</h3><p>Both settings provide ground-truth 3D bounding boxes. ARIADNE improves over SPAZER by 4.2 points without ground-truth class labels and by 10.4 points when those labels are provided.</p>
+<table id="nr3d"><thead><tr><th>Method</th><th scope="col">Ground-truth class labels</th><th>Accuracy</th></tr></thead>
+<tbody><tr><th>SeqVLM</th><td>No</td><td>53.2</td></tr>
+<tr><th>SPAZER</th><td>No</td><td>63.8</td></tr>
+<tr class="ours"><th>ARIADNE</th><td>No</td><td>68.0</td></tr>
+<tr><th>SPAZER</th><td>Yes</td><td>73.2</td></tr>
+<tr class="ours"><th>ARIADNE</th><td>Yes</td><td>83.6</td></tr></tbody></table></div>
+</div><div class="results-sub">
+<div class="prose">
+<h3>Comparing frameworks with the same model</h3><p>To test whether the ranking depends on the underlying model, we compare the four methods on ScanRefer with each of two open-weight Qwen models. ARIADNE ranks first on both, leading SPAZER at Acc@0.5 by 3.6 points on Qwen3.8-27B and 3.2 points on Qwen3.6-27B.</p>
+</div>
+<div class="overflow same-mllm-wrap">
+<table class="same-mllm"><caption>ScanRefer · Acc@0.25 / Acc@0.5 (%)</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Seed 2.0 Lite</th><th scope="col">Qwen3.8-27B</th><th scope="col">Qwen3.6-27B</th></tr></thead>
+<tbody>
+<tr><th scope="row">SeeGround</th><td>53.2 / 47.6</td><td>52.8 / 45.6</td><td>51.6 / 45.2</td></tr>
+<tr><th scope="row">SeqVLM</th><td>57.2 / 52.0</td><td>53.6 / 47.6</td><td>52.0 / 46.4</td></tr>
+<tr><th scope="row">SPAZER</th><td>60.8 / 52.8</td><td>58.4 / 50.8</td><td>57.6 / 49.2</td></tr>
+<tr class="ours"><th scope="row">ARIADNE</th><td>62.4 / 55.6</td><td>61.6 / 54.4</td><td>59.6 / 52.4</td></tr>
+</tbody></table>
+</div>
+</div><div class="results-sub ablation-row">
+<div>
+<h3>Ablation on ScanRefer</h3><p>Stitching extends the field of view, while rendering changes the viewing angle. Combining all three sources outperforms either two-source combination. Relative to captured frames alone, accuracy rises by 5.6 points at Acc@0.25 and 2.8 at Acc@0.5.</p>
+</div>
+<div>
+<table><thead><tr><th>Available views</th><th>Acc@0.25</th><th>Acc@0.5</th></tr></thead>
+<tbody>
+<tr><th scope="row">Local</th><td>56.8</td><td>52.8</td></tr>
+<tr><th scope="row">Local + Stitch</th><td>57.6</td><td>52.0</td></tr>
+<tr><th scope="row">Local + Render</th><td>59.6</td><td>52.8</td></tr>
+<tr class="ours"><th scope="row">All sources</th><td>62.4</td><td>55.6</td></tr>
+</tbody></table>
+</div>
+</div></section><section id="read-citation" hidden><h2>BibTeX</h2><div class="cite"><button id="copy">Copy</button><pre id="bib">@inproceedings{mo2027ariadne,
+  title = {{ARIADNE}: Disambiguation-Guided Active Perception for Zero-Shot {3D} Visual Grounding},
+  author = {Mo, Wentao and Liu, Yang},
+  booktitle = {International Conference on Learning Representations},
+  year = {2027},
+  url = {https://openreview.net/forum?id=ISGH4DAv4F}
+}</pre></div></section></div>
+  <footer><button id="prev-page"></button><button id="next-page"></button></footer>
+</dialog>
+<dialog id="lightbox" aria-label="Enlarged illustration"><button aria-label="Close illustration">×</button><img alt=""></dialog>
+<noscript>JavaScript is required for the canvas. <a href="../">Read the project page</a>.</noscript>
+</body></html>

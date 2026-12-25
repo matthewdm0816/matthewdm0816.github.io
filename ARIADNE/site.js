@@ -181,11 +181,12 @@ new ResizeObserver(()=>selectView(currentView,false)).observe(viewTrack);
 const outline = document.querySelector('.outline');
 const anchors = Array.from(outline.querySelectorAll('a'));
 const destinations = anchors.map(link=>byId(link.hash.slice(1)));
+const canvasLink = document.querySelector('.canvas-link');
+if(location.protocol==='file:' && canvasLink.getAttribute('href')==='beta/') canvasLink.href='beta/index.html';
 let selectedAnchor = anchors[0];
 let outlineFrame;
 function syncOutline() {
   outlineFrame = null;
-  if (!outline.offsetWidth) return;
   const bottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
   const line = Math.min(170,innerHeight * .25);
   let current = 0;
@@ -196,6 +197,7 @@ function syncOutline() {
   if(active!==selectedAnchor) {
     selectedAnchor.removeAttribute('aria-current');
     active.setAttribute('aria-current','location');
+    canvasLink.hash=active===anchors[0]?'':active.hash;
     selectedAnchor=active;
   }
 }
