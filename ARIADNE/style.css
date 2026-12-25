@@ -212,3 +212,21 @@ footer{font-size:13px}#large{max-width:86vw}
 }
 @media(max-width:360px){.resources svg{display:none}.topbar{gap:6px}}
 @media(prefers-reduced-motion:reduce){.resources a:hover{transform:none}}
+
+/* Use the margin for the outline, leaving figures and tables at their full width. */
+.outline{display:none}
+@media(min-width:1280px) and (min-height:445px){
+  .topbar>a:not(.brand){display:none}
+  .outline{display:flex;position:fixed;top:50%;transform:translateY(-50%);right:calc(50% + 537px);
+    flex-direction:column;align-items:stretch;gap:0;padding:0;width:clamp(94px,calc(50% - 548px),128px);
+    border:0;border-left:1px solid var(--line);font-size:14px;line-height:1.5}
+  .outline a{padding:7px 0 7px 12px;border-left:2px solid transparent;margin-left:-1px}
+  .outline .sub{padding:5px 0 5px 23px;font-size:13px}
+  .outline a:hover,.outline a[aria-current]{color:var(--teal);text-decoration:none}
+  .outline a[aria-current]{font-weight:650;border-color:currentColor}
+}
+@media(max-width:1279px),(max-height:444px){
+  .topbar{position:sticky;top:0;z-index:8;background:#fff}
+  section,.method-part{scroll-margin-top:72px}
+}
+@media print{.outline{display:none}.topbar{position:static}}

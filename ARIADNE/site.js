@@ -176,3 +176,33 @@ viewTrack.addEventListener('scroll',()=>{
 },{passive:true});
 selectView(currentView,false);
 new ResizeObserver(()=>selectView(currentView,false)).observe(viewTrack);
+
+// A short final section may never reach the usual reading line.
+const outline = document.querySelector('.outline');
+const anchors = Array.from(outline.querySelectorAll('a'));
+const destinations = anchors.map(link=>byId(link.hash.slice(1)));
+let selectedAnchor = anchors[0];
+let outlineFrame;
+function syncOutline() {
+  outlineFrame = null;
+  if (!outline.offsetWidth) return;
+  const bottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+  const line = Math.min(170,innerHeight * .25);
+  let current = 0;
+  destinations.forEach((section,index)=>{
+    if(section.getBoundingClientRect().top <= line) current=index;
+  });
+  const active = bottom ? anchors.at(-1) : anchors[current];
+  if(active!==selectedAnchor) {
+    selectedAnchor.removeAttribute('aria-current');
+    active.setAttribute('aria-current','location');
+    selectedAnchor=active;
+  }
+}
+function queueOutline() {
+  if (outlineFrame==null) outlineFrame=requestAnimationFrame(syncOutline);
+}
+addEventListener('scroll',queueOutline,{passive:true});
+addEventListener('resize',queueOutline);
+new ResizeObserver(queueOutline).observe(document.querySelector('main'));
+syncOutline();
